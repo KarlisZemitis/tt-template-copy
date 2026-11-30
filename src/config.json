@@ -20,7 +20,7 @@
   "//14": "VERILOG_FILES - List all source files for your design, relative to",
   "//15": "the project root. Add additional entries for multi-file designs.",
   "VERILOG_FILES": [
-    "dir::cosmos.v"
+    "dir::src/project.v"
   ],
 
   "//16": "----------------------------------------------------------------",
