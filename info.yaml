@@ -19,13 +19,13 @@ project:
 
 pinout:
   # Inputs
-  ui[0]: "left"
-  ui[1]: "right"
+  ui[0]: "left button"
+  ui[1]: "right button"
   ui[2]: ""
   ui[3]: ""
-  ui[4]: "gamepad latch"
-  ui[5]: "gamepad clock"
-  ui[6]: "gamepad data"
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
   ui[7]: ""
 
   # Outputs (TinyVGA PMOD)
