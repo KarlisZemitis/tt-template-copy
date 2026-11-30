@@ -1,40 +1,44 @@
-# Tiny Tapeout project information (Wokwi project)
+# Tiny Tapeout project information
 project:
-  wokwi_id: "478043455160104961" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "Tiny Tapeout Template Copy" # Project title
-  author: "Kārlis Zemītis" # Your name
-  discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "Tests1" # One line description of what your project does
-  language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
+  title:        "Space Run"
+  author:       "Karlis Zemitis"
+  discord:      ""
+  description:  "Dodge asteroids in a 3D-looking spaceship while stars stream past (VGA game)"
+  language:     "Verilog"
+  clock_hz:     25175000
 
-  # How many tiles your design occupies? A single tile is about 167x108 uM.
-  tiles: "1x1" # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
+  # Sized for one tile. If placement fails, set USE_STARS or USE_BANKING to 0 in project.v,
+  # or use "1x2".
+  tiles: "1x1"
 
-# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
-# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+  # Must match the module name in src/project.v
+  top_module:  "tt_um_space_run"
+
+  source_files:
+    - "project.v"
+
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
+  ui[0]: "left"
+  ui[1]: "right"
   ui[2]: ""
   ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
+  ui[4]: "gamepad latch"
+  ui[5]: "gamepad clock"
+  ui[6]: "gamepad data"
   ui[7]: ""
 
-  # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  # Outputs (TinyVGA PMOD)
+  uo[0]: "R1"
+  uo[1]: "G1"
+  uo[2]: "B1"
+  uo[3]: "VSync"
+  uo[4]: "R0"
+  uo[5]: "G0"
+  uo[6]: "B0"
+  uo[7]: "HSync"
 
-  # Bidirectional pins
+  # Bidirectional pins (unused)
   uio[0]: ""
   uio[1]: ""
   uio[2]: ""
